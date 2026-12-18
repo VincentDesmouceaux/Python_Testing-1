@@ -28,7 +28,7 @@ pycodestyle==2.12.1
 pyflakes==3.2.0
 Pygments==2.19.1
 PySocks==1.7.1
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 pyzmq==26.2.1
 requests==2.32.3
 selenium==4.28.1
